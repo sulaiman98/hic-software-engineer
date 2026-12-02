@@ -1,0 +1,20 @@
+# Tool configuration only; this repository is not an installable package.
+
+[tool.ruff]
+target-version = "py310"   # the brief's minimum Python version
+line-length = 100
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, bugbear, import order, simplify, naming, pyupgrade
+select = ["E", "F", "W", "B", "I", "SIM", "N", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["extract"]
+
+[tool.pytest.ini_options]
+pythonpath = ["task1"]
+testpaths = ["task1/tests"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true

@@ -1,0 +1,411 @@
+{
+ "headers": [
+  {
+   "name": "dx",
+   "column": "Data",
+   "valueType": "TEXT",
+   "type": "java.lang.String",
+   "hidden": false,
+   "meta": true
+  },
+  {
+   "name": "pe",
+   "column": "Period",
+   "valueType": "TEXT",
+   "type": "java.lang.String",
+   "hidden": false,
+   "meta": true
+  },
+  {
+   "name": "ou",
+   "column": "Organisation unit",
+   "valueType": "TEXT",
+   "type": "java.lang.String",
+   "hidden": false,
+   "meta": true
+  },
+  {
+   "name": "value",
+   "column": "Value",
+   "valueType": "NUMBER",
+   "type": "java.lang.Double",
+   "hidden": false,
+   "meta": false
+  }
+ ],
+ "metaData": {
+  "items": {
+   "n6aMJNLdvep": {
+    "name": "Penta3 doses given"
+   },
+   "jUb8gELQApl": {
+    "name": "Kailahun"
+   },
+   "eIQbndfxQMb": {
+    "name": "Tonkolili"
+   },
+   "202609": {
+    "name": "September 2026"
+   },
+   "Vth0fbpFcsO": {
+    "name": "Kono"
+   },
+   "O6uvpzGd5pu": {
+    "name": "Bo"
+   },
+   "bL4ooGhyHRQ": {
+    "name": "Pujehun"
+   },
+   "SdOUI2yT46H": {
+    "name": "5-14y"
+   },
+   "kJq2mPyFEHo": {
+    "name": "Kenema"
+   },
+   "wjP19dkFeIk": {
+    "uid": "wjP19dkFeIk",
+    "name": "District"
+   },
+   "jOkIbJVhECg": {
+    "name": "15y+"
+   },
+   "at6UHUQatSo": {
+    "name": "Western Area"
+   },
+   "dx": {
+    "name": "Data"
+   },
+   "pq2XI5kz2BY": {
+    "name": "Fixed"
+   },
+   "PT59n8BQbqM": {
+    "name": "Outreach"
+   },
+   "S34ULMcHMca": {
+    "name": "0-11m"
+   },
+   "TEQlaapDQoK": {
+    "name": "Port Loko"
+   },
+   "psbwp3CQEhs": {
+    "name": "Fixed, >1y"
+   },
+   "PMa2VCrupOd": {
+    "name": "Kambia"
+   },
+   "ou": {
+    "name": "Organisation unit"
+   },
+   "Prlt0C1RF0s": {
+    "name": "Fixed, <1y"
+   },
+   "hEFKSsPV5et": {
+    "name": "Outreach, >1y"
+   },
+   "V6L425pT3A0": {
+    "name": "Outreach, <1y"
+   },
+   "fbfJHSPpUQD": {
+    "name": "ANC 1st visit"
+   },
+   "wHBMVthqIX4": {
+    "name": "12-59m"
+   },
+   "fdc6uOvgoji": {
+    "name": "Bombali"
+   },
+   "wZwzzRnr9N4": {
+    "name": "Rapid diagnostic test for Malaria positive"
+   },
+   "pe": {
+    "name": "Period"
+   },
+   "lc3eMKXaEfw": {
+    "name": "Bonthe"
+   },
+   "qhqAxPSTUXp": {
+    "name": "Koinadugu"
+   },
+   "jmIPBj66vD6": {
+    "name": "Moyamba"
+   }
+  },
+  "dimensions": {
+   "dx": [
+    "wZwzzRnr9N4",
+    "fbfJHSPpUQD",
+    "n6aMJNLdvep"
+   ],
+   "pe": [
+    "202609"
+   ],
+   "ou": [
+    "O6uvpzGd5pu",
+    "fdc6uOvgoji",
+    "lc3eMKXaEfw",
+    "jUb8gELQApl",
+    "PMa2VCrupOd",
+    "kJq2mPyFEHo",
+    "qhqAxPSTUXp",
+    "Vth0fbpFcsO",
+    "jmIPBj66vD6",
+    "TEQlaapDQoK",
+    "bL4ooGhyHRQ",
+    "eIQbndfxQMb",
+    "at6UHUQatSo"
+   ],
+   "co": [
+    "S34ULMcHMca",
+    "pq2XI5kz2BY",
+    "psbwp3CQEhs",
+    "Prlt0C1RF0s",
+    "hEFKSsPV5et",
+    "PT59n8BQbqM",
+    "SdOUI2yT46H",
+    "V6L425pT3A0",
+    "wHBMVthqIX4",
+    "jOkIbJVhECg"
+   ]
+  }
+ },
+ "rowContext": {},
+ "headerWidth": 4,
+ "height": 39,
+ "width": 4,
+ "rows": [
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "qhqAxPSTUXp",
+   "1080"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "jUb8gELQApl",
+   "386"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "fdc6uOvgoji",
+   "1323"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "eIQbndfxQMb",
+   "204"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "qhqAxPSTUXp",
+   "3463"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "TEQlaapDQoK",
+   "2033"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "lc3eMKXaEfw",
+   "1316"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "TEQlaapDQoK",
+   "6927"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "kJq2mPyFEHo",
+   "2034"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "PMa2VCrupOd",
+   "4761"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "bL4ooGhyHRQ",
+   "6694"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "jUb8gELQApl",
+   "5671"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "kJq2mPyFEHo",
+   "634"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "bL4ooGhyHRQ",
+   "271"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "PMa2VCrupOd",
+   "157"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "kJq2mPyFEHo",
+   "8123"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "PMa2VCrupOd",
+   "1140"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "bL4ooGhyHRQ",
+   "1036"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "jUb8gELQApl",
+   "1192"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "eIQbndfxQMb",
+   "2228"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "TEQlaapDQoK",
+   "353"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "qhqAxPSTUXp",
+   "195"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "jmIPBj66vD6",
+   "4974"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "at6UHUQatSo",
+   "2121"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "jmIPBj66vD6",
+   "363"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "O6uvpzGd5pu",
+   "3305"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "lc3eMKXaEfw",
+   "190"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "at6UHUQatSo",
+   "4004"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "jmIPBj66vD6",
+   "1437"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "Vth0fbpFcsO",
+   "2064"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "lc3eMKXaEfw",
+   "712"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "eIQbndfxQMb",
+   "10256"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "fdc6uOvgoji",
+   "470"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "O6uvpzGd5pu",
+   "16090"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "fdc6uOvgoji",
+   "3743"
+  ],
+  [
+   "wZwzzRnr9N4",
+   "202609",
+   "at6UHUQatSo",
+   "6370"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "Vth0fbpFcsO",
+   "139"
+  ],
+  [
+   "fbfJHSPpUQD",
+   "202609",
+   "Vth0fbpFcsO",
+   "876"
+  ],
+  [
+   "n6aMJNLdvep",
+   "202609",
+   "O6uvpzGd5pu",
+   "543"
+  ]
+ ]
+}

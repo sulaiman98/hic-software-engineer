@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local database (rebuilt by task1/extract.py)
+*.db
+*.sqlite3
+
+# Local exploration of the DHIS2 API (helper script, notes, saved responses)
+task1/explore.py
+task1/DHIS2_FINDINGS.md
+task1/data/explore/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

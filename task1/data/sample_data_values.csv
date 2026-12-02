@@ -1,0 +1,422 @@
+period,district,indicator_key,indicator_name,value
+202512,Bo,anc1,ANC 1st visit,2167
+202512,Bombali,anc1,ANC 1st visit,1410
+202512,Kailahun,anc1,ANC 1st visit,1152
+202512,Kambia,anc1,ANC 1st visit,1295
+202512,Kenema,anc1,ANC 1st visit,1909
+202512,Kono,anc1,ANC 1st visit,1152
+202512,Moyamba,anc1,ANC 1st visit,1129
+202512,Pujehun,anc1,ANC 1st visit,6
+202512,Tonkolili,anc1,ANC 1st visit,1885
+202512,Western Area,anc1,ANC 1st visit,3878
+202601,Bo,anc1,ANC 1st visit,2533
+202601,Bombali,anc1,ANC 1st visit,1523
+202601,Bonthe,anc1,ANC 1st visit,617
+202601,Kailahun,anc1,ANC 1st visit,1219
+202601,Kambia,anc1,ANC 1st visit,1359
+202601,Kenema,anc1,ANC 1st visit,1956
+202601,Koinadugu,anc1,ANC 1st visit,839
+202601,Kono,anc1,ANC 1st visit,741
+202601,Moyamba,anc1,ANC 1st visit,1440
+202601,Port Loko,anc1,ANC 1st visit,2016
+202601,Pujehun,anc1,ANC 1st visit,1244
+202601,Tonkolili,anc1,ANC 1st visit,1370
+202601,Western Area,anc1,ANC 1st visit,3163
+202602,Bo,anc1,ANC 1st visit,2481
+202602,Bombali,anc1,ANC 1st visit,1387
+202602,Bonthe,anc1,ANC 1st visit,541
+202602,Kailahun,anc1,ANC 1st visit,1146
+202602,Kambia,anc1,ANC 1st visit,932
+202602,Kenema,anc1,ANC 1st visit,1773
+202602,Koinadugu,anc1,ANC 1st visit,793
+202602,Kono,anc1,ANC 1st visit,1199
+202602,Moyamba,anc1,ANC 1st visit,1419
+202602,Port Loko,anc1,ANC 1st visit,1774
+202602,Pujehun,anc1,ANC 1st visit,1011
+202602,Tonkolili,anc1,ANC 1st visit,1441
+202602,Western Area,anc1,ANC 1st visit,2965
+202603,Bo,anc1,ANC 1st visit,2482
+202603,Bombali,anc1,ANC 1st visit,1380
+202603,Bonthe,anc1,ANC 1st visit,523
+202603,Kailahun,anc1,ANC 1st visit,1217
+202603,Kambia,anc1,ANC 1st visit,1074
+202603,Kenema,anc1,ANC 1st visit,1778
+202603,Koinadugu,anc1,ANC 1st visit,841
+202603,Kono,anc1,ANC 1st visit,981
+202603,Moyamba,anc1,ANC 1st visit,1167
+202603,Port Loko,anc1,ANC 1st visit,1681
+202603,Pujehun,anc1,ANC 1st visit,1005
+202603,Tonkolili,anc1,ANC 1st visit,1409
+202603,Western Area,anc1,ANC 1st visit,3038
+202604,Bo,anc1,ANC 1st visit,2575
+202604,Bombali,anc1,ANC 1st visit,1566
+202604,Bonthe,anc1,ANC 1st visit,534
+202604,Kailahun,anc1,ANC 1st visit,1264
+202604,Kambia,anc1,ANC 1st visit,1023
+202604,Kenema,anc1,ANC 1st visit,2074
+202604,Koinadugu,anc1,ANC 1st visit,820
+202604,Kono,anc1,ANC 1st visit,963
+202604,Moyamba,anc1,ANC 1st visit,1448
+202604,Port Loko,anc1,ANC 1st visit,1850
+202604,Pujehun,anc1,ANC 1st visit,1306
+202604,Tonkolili,anc1,ANC 1st visit,1465
+202604,Western Area,anc1,ANC 1st visit,4989
+202605,Bo,anc1,ANC 1st visit,3076
+202605,Bombali,anc1,ANC 1st visit,2122
+202605,Bonthe,anc1,ANC 1st visit,864
+202605,Kailahun,anc1,ANC 1st visit,1501
+202605,Kambia,anc1,ANC 1st visit,1481
+202605,Kenema,anc1,ANC 1st visit,3013
+202605,Koinadugu,anc1,ANC 1st visit,1042
+202605,Kono,anc1,ANC 1st visit,818
+202605,Moyamba,anc1,ANC 1st visit,1508
+202605,Port Loko,anc1,ANC 1st visit,3345
+202605,Pujehun,anc1,ANC 1st visit,1363
+202605,Tonkolili,anc1,ANC 1st visit,2492
+202605,Western Area,anc1,ANC 1st visit,6836
+202606,Bo,anc1,ANC 1st visit,2748
+202606,Bombali,anc1,ANC 1st visit,1718
+202606,Bonthe,anc1,ANC 1st visit,796
+202606,Kailahun,anc1,ANC 1st visit,1365
+202606,Kambia,anc1,ANC 1st visit,1326
+202606,Kenema,anc1,ANC 1st visit,2066
+202606,Koinadugu,anc1,ANC 1st visit,655
+202606,Kono,anc1,ANC 1st visit,913
+202606,Moyamba,anc1,ANC 1st visit,1390
+202606,Port Loko,anc1,ANC 1st visit,2703
+202606,Pujehun,anc1,ANC 1st visit,1348
+202606,Tonkolili,anc1,ANC 1st visit,2083
+202606,Western Area,anc1,ANC 1st visit,4702
+202607,Bo,anc1,ANC 1st visit,3402
+202607,Bombali,anc1,ANC 1st visit,1599
+202607,Bonthe,anc1,ANC 1st visit,749
+202607,Kailahun,anc1,ANC 1st visit,1360
+202607,Kambia,anc1,ANC 1st visit,1171
+202607,Kenema,anc1,ANC 1st visit,1854
+202607,Koinadugu,anc1,ANC 1st visit,746
+202607,Kono,anc1,ANC 1st visit,865
+202607,Moyamba,anc1,ANC 1st visit,1489
+202607,Port Loko,anc1,ANC 1st visit,2347
+202607,Pujehun,anc1,ANC 1st visit,1263
+202607,Tonkolili,anc1,ANC 1st visit,1709
+202607,Western Area,anc1,ANC 1st visit,4072
+202608,Bo,anc1,ANC 1st visit,2875
+202608,Bombali,anc1,ANC 1st visit,1624
+202608,Bonthe,anc1,ANC 1st visit,709
+202608,Kailahun,anc1,ANC 1st visit,1332
+202608,Kambia,anc1,ANC 1st visit,1050
+202608,Kenema,anc1,ANC 1st visit,1845
+202608,Koinadugu,anc1,ANC 1st visit,1004
+202608,Kono,anc1,ANC 1st visit,746
+202608,Moyamba,anc1,ANC 1st visit,1228
+202608,Port Loko,anc1,ANC 1st visit,2236
+202608,Pujehun,anc1,ANC 1st visit,1065
+202608,Tonkolili,anc1,ANC 1st visit,2082
+202608,Western Area,anc1,ANC 1st visit,4208
+202609,Bo,anc1,ANC 1st visit,3305
+202609,Bombali,anc1,ANC 1st visit,1323
+202609,Bonthe,anc1,ANC 1st visit,712
+202609,Kailahun,anc1,ANC 1st visit,1192
+202609,Kambia,anc1,ANC 1st visit,1140
+202609,Kenema,anc1,ANC 1st visit,2034
+202609,Koinadugu,anc1,ANC 1st visit,1080
+202609,Kono,anc1,ANC 1st visit,876
+202609,Moyamba,anc1,ANC 1st visit,1437
+202609,Port Loko,anc1,ANC 1st visit,2033
+202609,Pujehun,anc1,ANC 1st visit,1036
+202609,Tonkolili,anc1,ANC 1st visit,2228
+202609,Western Area,anc1,ANC 1st visit,4004
+202610,Bo,anc1,ANC 1st visit,2935
+202610,Bonthe,anc1,ANC 1st visit,658
+202610,Kailahun,anc1,ANC 1st visit,1266
+202610,Kambia,anc1,ANC 1st visit,1127
+202610,Kenema,anc1,ANC 1st visit,2009
+202610,Koinadugu,anc1,ANC 1st visit,1264
+202610,Moyamba,anc1,ANC 1st visit,1245
+202610,Port Loko,anc1,ANC 1st visit,2003
+202610,Pujehun,anc1,ANC 1st visit,8
+202610,Tonkolili,anc1,ANC 1st visit,2165
+202610,Western Area,anc1,ANC 1st visit,4290
+202611,Bo,anc1,ANC 1st visit,2827
+202611,Bombali,anc1,ANC 1st visit,1379
+202611,Kailahun,anc1,ANC 1st visit,1131
+202611,Kambia,anc1,ANC 1st visit,1342
+202611,Kenema,anc1,ANC 1st visit,2036
+202611,Moyamba,anc1,ANC 1st visit,1269
+202611,Port Loko,anc1,ANC 1st visit,1785
+202611,Pujehun,anc1,ANC 1st visit,7
+202611,Tonkolili,anc1,ANC 1st visit,2176
+202611,Western Area,anc1,ANC 1st visit,3974
+202512,Bo,malaria,Rapid diagnostic test for Malaria positive,13022
+202512,Bombali,malaria,Rapid diagnostic test for Malaria positive,2554
+202512,Kailahun,malaria,Rapid diagnostic test for Malaria positive,3978
+202512,Kambia,malaria,Rapid diagnostic test for Malaria positive,4183
+202512,Kenema,malaria,Rapid diagnostic test for Malaria positive,2820
+202512,Kono,malaria,Rapid diagnostic test for Malaria positive,2551
+202512,Moyamba,malaria,Rapid diagnostic test for Malaria positive,1858
+202512,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,6152
+202512,Western Area,malaria,Rapid diagnostic test for Malaria positive,3313
+202601,Bo,malaria,Rapid diagnostic test for Malaria positive,11111
+202601,Bombali,malaria,Rapid diagnostic test for Malaria positive,2061
+202601,Bonthe,malaria,Rapid diagnostic test for Malaria positive,748
+202601,Kailahun,malaria,Rapid diagnostic test for Malaria positive,3123
+202601,Kambia,malaria,Rapid diagnostic test for Malaria positive,2185
+202601,Kenema,malaria,Rapid diagnostic test for Malaria positive,3712
+202601,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,833
+202601,Kono,malaria,Rapid diagnostic test for Malaria positive,290
+202601,Moyamba,malaria,Rapid diagnostic test for Malaria positive,2730
+202601,Port Loko,malaria,Rapid diagnostic test for Malaria positive,2743
+202601,Pujehun,malaria,Rapid diagnostic test for Malaria positive,2764
+202601,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,3026
+202601,Western Area,malaria,Rapid diagnostic test for Malaria positive,3523
+202602,Bo,malaria,Rapid diagnostic test for Malaria positive,8769
+202602,Bombali,malaria,Rapid diagnostic test for Malaria positive,1693
+202602,Bonthe,malaria,Rapid diagnostic test for Malaria positive,529
+202602,Kailahun,malaria,Rapid diagnostic test for Malaria positive,2818
+202602,Kambia,malaria,Rapid diagnostic test for Malaria positive,1815
+202602,Kenema,malaria,Rapid diagnostic test for Malaria positive,3214
+202602,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,775
+202602,Kono,malaria,Rapid diagnostic test for Malaria positive,1049
+202602,Moyamba,malaria,Rapid diagnostic test for Malaria positive,2709
+202602,Port Loko,malaria,Rapid diagnostic test for Malaria positive,2763
+202602,Pujehun,malaria,Rapid diagnostic test for Malaria positive,2473
+202602,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,2563
+202602,Western Area,malaria,Rapid diagnostic test for Malaria positive,3553
+202603,Bo,malaria,Rapid diagnostic test for Malaria positive,10636
+202603,Bombali,malaria,Rapid diagnostic test for Malaria positive,1934
+202603,Bonthe,malaria,Rapid diagnostic test for Malaria positive,501
+202603,Kailahun,malaria,Rapid diagnostic test for Malaria positive,2798
+202603,Kambia,malaria,Rapid diagnostic test for Malaria positive,1618
+202603,Kenema,malaria,Rapid diagnostic test for Malaria positive,5046
+202603,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,952
+202603,Kono,malaria,Rapid diagnostic test for Malaria positive,1126
+202603,Moyamba,malaria,Rapid diagnostic test for Malaria positive,2677
+202603,Port Loko,malaria,Rapid diagnostic test for Malaria positive,2882
+202603,Pujehun,malaria,Rapid diagnostic test for Malaria positive,2504
+202603,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,3005
+202603,Western Area,malaria,Rapid diagnostic test for Malaria positive,3255
+202604,Bo,malaria,Rapid diagnostic test for Malaria positive,12090
+202604,Bombali,malaria,Rapid diagnostic test for Malaria positive,2183
+202604,Bonthe,malaria,Rapid diagnostic test for Malaria positive,843
+202604,Kailahun,malaria,Rapid diagnostic test for Malaria positive,4053
+202604,Kambia,malaria,Rapid diagnostic test for Malaria positive,1311
+202604,Kenema,malaria,Rapid diagnostic test for Malaria positive,5176
+202604,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,1377
+202604,Kono,malaria,Rapid diagnostic test for Malaria positive,1617
+202604,Moyamba,malaria,Rapid diagnostic test for Malaria positive,4799
+202604,Port Loko,malaria,Rapid diagnostic test for Malaria positive,2963
+202604,Pujehun,malaria,Rapid diagnostic test for Malaria positive,4158
+202604,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,3947
+202604,Western Area,malaria,Rapid diagnostic test for Malaria positive,5572
+202605,Bo,malaria,Rapid diagnostic test for Malaria positive,15613
+202605,Bombali,malaria,Rapid diagnostic test for Malaria positive,8941
+202605,Bonthe,malaria,Rapid diagnostic test for Malaria positive,3156
+202605,Kailahun,malaria,Rapid diagnostic test for Malaria positive,6820
+202605,Kambia,malaria,Rapid diagnostic test for Malaria positive,3534
+202605,Kenema,malaria,Rapid diagnostic test for Malaria positive,9403
+202605,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,3939
+202605,Kono,malaria,Rapid diagnostic test for Malaria positive,4361
+202605,Moyamba,malaria,Rapid diagnostic test for Malaria positive,7468
+202605,Port Loko,malaria,Rapid diagnostic test for Malaria positive,7768
+202605,Pujehun,malaria,Rapid diagnostic test for Malaria positive,6800
+202605,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,11036
+202605,Western Area,malaria,Rapid diagnostic test for Malaria positive,9317
+202606,Bo,malaria,Rapid diagnostic test for Malaria positive,15635
+202606,Bombali,malaria,Rapid diagnostic test for Malaria positive,6467
+202606,Bonthe,malaria,Rapid diagnostic test for Malaria positive,1964
+202606,Kailahun,malaria,Rapid diagnostic test for Malaria positive,8934
+202606,Kambia,malaria,Rapid diagnostic test for Malaria positive,4158
+202606,Kenema,malaria,Rapid diagnostic test for Malaria positive,7153
+202606,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,2502
+202606,Kono,malaria,Rapid diagnostic test for Malaria positive,3877
+202606,Moyamba,malaria,Rapid diagnostic test for Malaria positive,6699
+202606,Port Loko,malaria,Rapid diagnostic test for Malaria positive,9013
+202606,Pujehun,malaria,Rapid diagnostic test for Malaria positive,7486
+202606,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,7646
+202606,Western Area,malaria,Rapid diagnostic test for Malaria positive,7843
+202607,Bo,malaria,Rapid diagnostic test for Malaria positive,17853
+202607,Bombali,malaria,Rapid diagnostic test for Malaria positive,4419
+202607,Bonthe,malaria,Rapid diagnostic test for Malaria positive,2086
+202607,Kailahun,malaria,Rapid diagnostic test for Malaria positive,6955
+202607,Kambia,malaria,Rapid diagnostic test for Malaria positive,2929
+202607,Kenema,malaria,Rapid diagnostic test for Malaria positive,6373
+202607,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,1771
+202607,Kono,malaria,Rapid diagnostic test for Malaria positive,3282
+202607,Moyamba,malaria,Rapid diagnostic test for Malaria positive,6427
+202607,Port Loko,malaria,Rapid diagnostic test for Malaria positive,6608
+202607,Pujehun,malaria,Rapid diagnostic test for Malaria positive,7945
+202607,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,6945
+202607,Western Area,malaria,Rapid diagnostic test for Malaria positive,5811
+202608,Bo,malaria,Rapid diagnostic test for Malaria positive,18017
+202608,Bombali,malaria,Rapid diagnostic test for Malaria positive,4198
+202608,Bonthe,malaria,Rapid diagnostic test for Malaria positive,1883
+202608,Kailahun,malaria,Rapid diagnostic test for Malaria positive,6969
+202608,Kambia,malaria,Rapid diagnostic test for Malaria positive,1820
+202608,Kenema,malaria,Rapid diagnostic test for Malaria positive,8312
+202608,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,2563
+202608,Kono,malaria,Rapid diagnostic test for Malaria positive,2721
+202608,Moyamba,malaria,Rapid diagnostic test for Malaria positive,4440
+202608,Port Loko,malaria,Rapid diagnostic test for Malaria positive,7234
+202608,Pujehun,malaria,Rapid diagnostic test for Malaria positive,7039
+202608,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,7457
+202608,Western Area,malaria,Rapid diagnostic test for Malaria positive,6370
+202609,Bo,malaria,Rapid diagnostic test for Malaria positive,16090
+202609,Bombali,malaria,Rapid diagnostic test for Malaria positive,3743
+202609,Bonthe,malaria,Rapid diagnostic test for Malaria positive,1316
+202609,Kailahun,malaria,Rapid diagnostic test for Malaria positive,5671
+202609,Kambia,malaria,Rapid diagnostic test for Malaria positive,4761
+202609,Kenema,malaria,Rapid diagnostic test for Malaria positive,8123
+202609,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,3463
+202609,Kono,malaria,Rapid diagnostic test for Malaria positive,2064
+202609,Moyamba,malaria,Rapid diagnostic test for Malaria positive,4974
+202609,Port Loko,malaria,Rapid diagnostic test for Malaria positive,6927
+202609,Pujehun,malaria,Rapid diagnostic test for Malaria positive,6694
+202609,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,10256
+202609,Western Area,malaria,Rapid diagnostic test for Malaria positive,6370
+202610,Bo,malaria,Rapid diagnostic test for Malaria positive,14692
+202610,Bonthe,malaria,Rapid diagnostic test for Malaria positive,1797
+202610,Kailahun,malaria,Rapid diagnostic test for Malaria positive,6358
+202610,Kambia,malaria,Rapid diagnostic test for Malaria positive,4968
+202610,Kenema,malaria,Rapid diagnostic test for Malaria positive,5022
+202610,Koinadugu,malaria,Rapid diagnostic test for Malaria positive,3700
+202610,Moyamba,malaria,Rapid diagnostic test for Malaria positive,4441
+202610,Port Loko,malaria,Rapid diagnostic test for Malaria positive,5558
+202610,Pujehun,malaria,Rapid diagnostic test for Malaria positive,20
+202610,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,9296
+202610,Western Area,malaria,Rapid diagnostic test for Malaria positive,5908
+202611,Bo,malaria,Rapid diagnostic test for Malaria positive,14898
+202611,Bombali,malaria,Rapid diagnostic test for Malaria positive,2939
+202611,Kailahun,malaria,Rapid diagnostic test for Malaria positive,4929
+202611,Kambia,malaria,Rapid diagnostic test for Malaria positive,4859
+202611,Kenema,malaria,Rapid diagnostic test for Malaria positive,3579
+202611,Moyamba,malaria,Rapid diagnostic test for Malaria positive,3249
+202611,Port Loko,malaria,Rapid diagnostic test for Malaria positive,4654
+202611,Pujehun,malaria,Rapid diagnostic test for Malaria positive,128
+202611,Tonkolili,malaria,Rapid diagnostic test for Malaria positive,8148
+202611,Western Area,malaria,Rapid diagnostic test for Malaria positive,3696
+202512,Bo,penta3,Penta3 doses given,341
+202512,Bombali,penta3,Penta3 doses given,287
+202512,Kailahun,penta3,Penta3 doses given,235
+202512,Kambia,penta3,Penta3 doses given,95
+202512,Kenema,penta3,Penta3 doses given,469
+202512,Kono,penta3,Penta3 doses given,206
+202512,Moyamba,penta3,Penta3 doses given,294
+202512,Tonkolili,penta3,Penta3 doses given,140
+202512,Western Area,penta3,Penta3 doses given,1752
+202601,Bo,penta3,Penta3 doses given,360
+202601,Bombali,penta3,Penta3 doses given,355
+202601,Bonthe,penta3,Penta3 doses given,78
+202601,Kailahun,penta3,Penta3 doses given,371
+202601,Kambia,penta3,Penta3 doses given,119
+202601,Kenema,penta3,Penta3 doses given,372
+202601,Koinadugu,penta3,Penta3 doses given,104
+202601,Kono,penta3,Penta3 doses given,57
+202601,Moyamba,penta3,Penta3 doses given,266
+202601,Port Loko,penta3,Penta3 doses given,244
+202601,Pujehun,penta3,Penta3 doses given,245
+202601,Tonkolili,penta3,Penta3 doses given,166
+202601,Western Area,penta3,Penta3 doses given,1945
+202602,Bo,penta3,Penta3 doses given,725
+202602,Bombali,penta3,Penta3 doses given,371
+202602,Bonthe,penta3,Penta3 doses given,102
+202602,Kailahun,penta3,Penta3 doses given,346
+202602,Kambia,penta3,Penta3 doses given,98
+202602,Kenema,penta3,Penta3 doses given,491
+202602,Koinadugu,penta3,Penta3 doses given,114
+202602,Kono,penta3,Penta3 doses given,146
+202602,Moyamba,penta3,Penta3 doses given,284
+202602,Port Loko,penta3,Penta3 doses given,313
+202602,Pujehun,penta3,Penta3 doses given,240
+202602,Tonkolili,penta3,Penta3 doses given,178
+202602,Western Area,penta3,Penta3 doses given,2167
+202603,Bo,penta3,Penta3 doses given,375
+202603,Bombali,penta3,Penta3 doses given,342
+202603,Bonthe,penta3,Penta3 doses given,86
+202603,Kailahun,penta3,Penta3 doses given,348
+202603,Kambia,penta3,Penta3 doses given,130
+202603,Kenema,penta3,Penta3 doses given,518
+202603,Koinadugu,penta3,Penta3 doses given,139
+202603,Kono,penta3,Penta3 doses given,230
+202603,Moyamba,penta3,Penta3 doses given,352
+202603,Port Loko,penta3,Penta3 doses given,254
+202603,Pujehun,penta3,Penta3 doses given,237
+202603,Tonkolili,penta3,Penta3 doses given,204
+202603,Western Area,penta3,Penta3 doses given,2030
+202604,Bo,penta3,Penta3 doses given,398
+202604,Bombali,penta3,Penta3 doses given,362
+202604,Bonthe,penta3,Penta3 doses given,103
+202604,Kailahun,penta3,Penta3 doses given,416
+202604,Kambia,penta3,Penta3 doses given,148
+202604,Kenema,penta3,Penta3 doses given,519
+202604,Koinadugu,penta3,Penta3 doses given,99
+202604,Kono,penta3,Penta3 doses given,230
+202604,Moyamba,penta3,Penta3 doses given,304
+202604,Port Loko,penta3,Penta3 doses given,364
+202604,Pujehun,penta3,Penta3 doses given,300
+202604,Tonkolili,penta3,Penta3 doses given,229
+202604,Western Area,penta3,Penta3 doses given,1787
+202605,Bo,penta3,Penta3 doses given,418
+202605,Bombali,penta3,Penta3 doses given,305
+202605,Bonthe,penta3,Penta3 doses given,92
+202605,Kailahun,penta3,Penta3 doses given,358
+202605,Kambia,penta3,Penta3 doses given,143
+202605,Kenema,penta3,Penta3 doses given,648
+202605,Koinadugu,penta3,Penta3 doses given,162
+202605,Kono,penta3,Penta3 doses given,229
+202605,Moyamba,penta3,Penta3 doses given,271
+202605,Port Loko,penta3,Penta3 doses given,296
+202605,Pujehun,penta3,Penta3 doses given,288
+202605,Tonkolili,penta3,Penta3 doses given,188
+202605,Western Area,penta3,Penta3 doses given,2403
+202606,Bo,penta3,Penta3 doses given,427
+202606,Bombali,penta3,Penta3 doses given,291
+202606,Bonthe,penta3,Penta3 doses given,143
+202606,Kailahun,penta3,Penta3 doses given,401
+202606,Kambia,penta3,Penta3 doses given,147
+202606,Kenema,penta3,Penta3 doses given,555
+202606,Koinadugu,penta3,Penta3 doses given,120
+202606,Kono,penta3,Penta3 doses given,220
+202606,Moyamba,penta3,Penta3 doses given,266
+202606,Port Loko,penta3,Penta3 doses given,315
+202606,Pujehun,penta3,Penta3 doses given,265
+202606,Tonkolili,penta3,Penta3 doses given,195
+202606,Western Area,penta3,Penta3 doses given,2150
+202607,Bo,penta3,Penta3 doses given,494
+202607,Bombali,penta3,Penta3 doses given,338
+202607,Bonthe,penta3,Penta3 doses given,133
+202607,Kailahun,penta3,Penta3 doses given,383
+202607,Kambia,penta3,Penta3 doses given,133
+202607,Kenema,penta3,Penta3 doses given,465
+202607,Koinadugu,penta3,Penta3 doses given,129
+202607,Kono,penta3,Penta3 doses given,169
+202607,Moyamba,penta3,Penta3 doses given,285
+202607,Port Loko,penta3,Penta3 doses given,303
+202607,Pujehun,penta3,Penta3 doses given,314
+202607,Tonkolili,penta3,Penta3 doses given,182
+202607,Western Area,penta3,Penta3 doses given,2136
+202608,Bo,penta3,Penta3 doses given,912
+202608,Bombali,penta3,Penta3 doses given,402
+202608,Bonthe,penta3,Penta3 doses given,194
+202608,Kailahun,penta3,Penta3 doses given,421
+202608,Kambia,penta3,Penta3 doses given,115
+202608,Kenema,penta3,Penta3 doses given,643
+202608,Koinadugu,penta3,Penta3 doses given,190
+202608,Kono,penta3,Penta3 doses given,105
+202608,Moyamba,penta3,Penta3 doses given,302
+202608,Port Loko,penta3,Penta3 doses given,340
+202608,Pujehun,penta3,Penta3 doses given,271
+202608,Tonkolili,penta3,Penta3 doses given,247
+202608,Western Area,penta3,Penta3 doses given,2346
+202609,Bo,penta3,Penta3 doses given,543
+202609,Bombali,penta3,Penta3 doses given,470
+202609,Bonthe,penta3,Penta3 doses given,190
+202609,Kailahun,penta3,Penta3 doses given,386
+202609,Kambia,penta3,Penta3 doses given,157
+202609,Kenema,penta3,Penta3 doses given,634
+202609,Koinadugu,penta3,Penta3 doses given,195
+202609,Kono,penta3,Penta3 doses given,139
+202609,Moyamba,penta3,Penta3 doses given,363
+202609,Port Loko,penta3,Penta3 doses given,353
+202609,Pujehun,penta3,Penta3 doses given,271
+202609,Tonkolili,penta3,Penta3 doses given,204
+202609,Western Area,penta3,Penta3 doses given,2121

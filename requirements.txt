@@ -1,0 +1,5 @@
+# Runtime dependencies, pinned to tested versions that still support Python 3.10.
+httpx==0.29.0
+python-dotenv==1.2.4
+fastapi==0.162.5
+uvicorn==0.54.0

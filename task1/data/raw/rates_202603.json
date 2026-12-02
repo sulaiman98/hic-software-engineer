@@ -1,0 +1,370 @@
+{
+ "headers": [
+  {
+   "name": "dx",
+   "column": "Data",
+   "valueType": "TEXT",
+   "type": "java.lang.String",
+   "hidden": false,
+   "meta": true
+  },
+  {
+   "name": "pe",
+   "column": "Period",
+   "valueType": "TEXT",
+   "type": "java.lang.String",
+   "hidden": false,
+   "meta": true
+  },
+  {
+   "name": "ou",
+   "column": "Organisation unit",
+   "valueType": "TEXT",
+   "type": "java.lang.String",
+   "hidden": false,
+   "meta": true
+  },
+  {
+   "name": "value",
+   "column": "Value",
+   "valueType": "NUMBER",
+   "type": "java.lang.Double",
+   "hidden": false,
+   "meta": false
+  }
+ ],
+ "metaData": {
+  "items": {
+   "BfMAe6Itzgt.REPORTING_RATE": {
+    "name": "Child Health - Reporting rate"
+   },
+   "jUb8gELQApl": {
+    "name": "Kailahun"
+   },
+   "TEQlaapDQoK": {
+    "name": "Port Loko"
+   },
+   "eIQbndfxQMb": {
+    "name": "Tonkolili"
+   },
+   "Vth0fbpFcsO": {
+    "name": "Kono"
+   },
+   "PMa2VCrupOd": {
+    "name": "Kambia"
+   },
+   "ou": {
+    "name": "Organisation unit"
+   },
+   "O6uvpzGd5pu": {
+    "name": "Bo"
+   },
+   "bL4ooGhyHRQ": {
+    "name": "Pujehun"
+   },
+   "kJq2mPyFEHo": {
+    "name": "Kenema"
+   },
+   "202603": {
+    "name": "March 2026"
+   },
+   "eZDhcZi6FLP.REPORTING_RATE": {
+    "name": "Morbidity - Reporting rate"
+   },
+   "wjP19dkFeIk": {
+    "uid": "wjP19dkFeIk",
+    "name": "District"
+   },
+   "fdc6uOvgoji": {
+    "name": "Bombali"
+   },
+   "at6UHUQatSo": {
+    "name": "Western Area"
+   },
+   "dx": {
+    "name": "Data"
+   },
+   "pe": {
+    "name": "Period"
+   },
+   "lc3eMKXaEfw": {
+    "name": "Bonthe"
+   },
+   "QX4ZTUbOt3a.REPORTING_RATE": {
+    "name": "Reproductive Health - Reporting rate"
+   },
+   "qhqAxPSTUXp": {
+    "name": "Koinadugu"
+   },
+   "jmIPBj66vD6": {
+    "name": "Moyamba"
+   }
+  },
+  "dimensions": {
+   "dx": [
+    "eZDhcZi6FLP.REPORTING_RATE",
+    "QX4ZTUbOt3a.REPORTING_RATE",
+    "BfMAe6Itzgt.REPORTING_RATE"
+   ],
+   "pe": [
+    "202603"
+   ],
+   "ou": [
+    "O6uvpzGd5pu",
+    "fdc6uOvgoji",
+    "lc3eMKXaEfw",
+    "jUb8gELQApl",
+    "PMa2VCrupOd",
+    "kJq2mPyFEHo",
+    "qhqAxPSTUXp",
+    "Vth0fbpFcsO",
+    "jmIPBj66vD6",
+    "TEQlaapDQoK",
+    "bL4ooGhyHRQ",
+    "eIQbndfxQMb",
+    "at6UHUQatSo"
+   ],
+   "co": []
+  }
+ },
+ "rowContext": {},
+ "headerWidth": 4,
+ "height": 39,
+ "width": 4,
+ "rows": [
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "jUb8gELQApl",
+   "94.81"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "eIQbndfxQMb",
+   "89.25"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "O6uvpzGd5pu",
+   "77.78"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "PMa2VCrupOd",
+   "91.94"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "Vth0fbpFcsO",
+   "72.94"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "bL4ooGhyHRQ",
+   "76.92"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "Vth0fbpFcsO",
+   "82.35"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "lc3eMKXaEfw",
+   "61.54"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "jmIPBj66vD6",
+   "96.81"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "lc3eMKXaEfw",
+   "65.38"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "eIQbndfxQMb",
+   "88.17"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "bL4ooGhyHRQ",
+   "75.38"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "jmIPBj66vD6",
+   "95.74"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "fdc6uOvgoji",
+   "98.96"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "kJq2mPyFEHo",
+   "96.72"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "fdc6uOvgoji",
+   "98.96"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "at6UHUQatSo",
+   "83.65"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "TEQlaapDQoK",
+   "88.99"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "eIQbndfxQMb",
+   "84.95"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "qhqAxPSTUXp",
+   "74.29"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "lc3eMKXaEfw",
+   "67.31"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "jmIPBj66vD6",
+   "96.81"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "at6UHUQatSo",
+   "82.69"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "O6uvpzGd5pu",
+   "76.98"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "fdc6uOvgoji",
+   "98.96"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "bL4ooGhyHRQ",
+   "76.92"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "Vth0fbpFcsO",
+   "80"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "PMa2VCrupOd",
+   "88.71"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "PMa2VCrupOd",
+   "90.32"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "qhqAxPSTUXp",
+   "72.86"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "jUb8gELQApl",
+   "94.81"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "qhqAxPSTUXp",
+   "74.29"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "O6uvpzGd5pu",
+   "76.8"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "kJq2mPyFEHo",
+   "95.08"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "TEQlaapDQoK",
+   "88.99"
+  ],
+  [
+   "BfMAe6Itzgt.REPORTING_RATE",
+   "202603",
+   "kJq2mPyFEHo",
+   "95.08"
+  ],
+  [
+   "eZDhcZi6FLP.REPORTING_RATE",
+   "202603",
+   "at6UHUQatSo",
+   "80.58"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "jUb8gELQApl",
+   "93.51"
+  ],
+  [
+   "QX4ZTUbOt3a.REPORTING_RATE",
+   "202603",
+   "TEQlaapDQoK",
+   "88.99"
+  ]
+ ]
+}
