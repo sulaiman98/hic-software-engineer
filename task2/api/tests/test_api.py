@@ -195,3 +195,15 @@ def test_missing_database_is_503_and_no_file_is_created(client, tmp_path):
     assert response.status_code == 503
     assert "task1/extract.py" in response.json()["detail"]
     assert not missing.exists()
+
+
+# ---------------------------------------------------------------- Task 3 page
+
+
+def test_dashboard_page_is_served_without_hiding_the_api(client):
+    page = client.get("/")
+    assert page.status_code == 200
+    assert "text/html" in page.headers["content-type"]
+    assert "HIC District Dashboard" in page.text
+    assert client.get("/app.js").status_code == 200
+    assert client.get("/indicators").headers["content-type"] == "application/json"

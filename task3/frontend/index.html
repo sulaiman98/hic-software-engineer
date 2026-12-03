@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HIC District Dashboard</title>
+  <link rel="icon" href="data:,">
+  <script>
+    // Set the theme before the page paints, so it never flashes the wrong one.
+    // Order: ?theme= in the link, then the saved choice, then the system setting.
+    (function () {
+      const fromLink = new URLSearchParams(location.search).get("theme");
+      const saved = localStorage.getItem("theme");
+      const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      const theme = ["light", "dark"].includes(fromLink) ? fromLink : saved || system;
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 12h4l3-8 4 16 3-8h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <div>
+          <div class="brand-name">Health Intelligence District Dashboard</div>
+          <div class="brand-sub">DHIS2 · Sierra Leone demo data</div>
+        </div>
+      </div>
+      <nav class="topbar-actions">
+        <a class="link-button" href="/docs" target="_blank" rel="noopener">API docs</a>
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div>
+        <h1 id="title">Indicator overview</h1>
+        <p class="muted">
+          <span id="period" class="chip">Loading…</span>
+          <span id="period-note">Most recent month with data for this indicator</span>
+        </p>
+      </div>
+      <label class="picker">
+        <span class="picker-label">Indicator</span>
+        <select id="indicator" disabled>
+          <option>Loading…</option>
+        </select>
+      </label>
+    </section>
+
+    <div id="status" class="alert" role="alert" hidden></div>
+
+    <section class="kpis" aria-label="Summary">
+      <article class="card kpi">
+        <div class="kpi-label">National total</div>
+        <div class="kpi-value" id="kpi-total">—</div>
+        <div class="kpi-sub" id="kpi-total-sub">&nbsp;</div>
+      </article>
+      <article class="card kpi">
+        <div class="kpi-label">Districts reported <span id="kpi-reported-chip" class="delta"></span></div>
+        <div class="kpi-value" id="kpi-reported">—</div>
+        <div class="kpi-sub" id="kpi-reported-sub">&nbsp;</div>
+      </article>
+      <article class="card kpi">
+        <div class="kpi-label">Completeness <span id="kpi-completeness-chip" class="delta"></span></div>
+        <div class="kpi-value" id="kpi-completeness">—</div>
+        <div class="kpi-sub" id="kpi-completeness-sub">&nbsp;</div>
+      </article>
+      <article class="card kpi">
+        <div class="kpi-label">Below 80% target</div>
+        <div class="kpi-value" id="kpi-below">—</div>
+        <div class="kpi-sub" id="kpi-below-sub">&nbsp;</div>
+      </article>
+    </section>
+
+    <section class="card table-card" id="report">
+      <div class="table-head">
+        <div>
+          <h2>Districts</h2>
+          <p class="muted">Click a column heading to sort.</p>
+        </div>
+        <div class="legend" aria-label="Legend">
+          <span class="pill good"><span class="dot"></span>80% or more</span>
+          <span class="pill low"><span class="dot"></span>Below 80%</span>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" aria-sort="ascending"><button type="button" data-sort="district">District</button></th>
+              <th scope="col" class="num" aria-sort="none"><button type="button" data-sort="value">Value</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="completeness">Data completeness</button></th>
+              <th scope="col">Missing indicators</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">National total</th>
+              <td id="national" class="num"></td>
+              <td colspan="2" id="national-note" class="muted"></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <footer class="notes muted">
+      <p><strong>Data completeness</strong> is the share of the tracked indicators a district reported
+        that month (expected: one value per indicator). With three indicators it can only be 0, 33, 67
+        or 100%, so a district meets the 80% target only when it reports all three.</p>
+      <p>The <strong>national total</strong> is the sum of the districts that reported; districts without
+        a value are excluded, so a total with missing districts is an undercount.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

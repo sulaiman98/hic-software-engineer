@@ -2,15 +2,13 @@
 
 Extract health data from DHIS2, serve it through a REST API, and display it in a lightweight interface.
 
-> Work in progress.
-
 ## Repository layout
 
 | Path | Contents |
 |------|----------|
 | `task1/` | DHIS2 extraction service (`extract.py`), `schema.sql`, sample extracted data |
 | `task2/api/` | FastAPI app: `main.py` builds the app, `routes.py` endpoints, `db.py` SQL, `schemas.py` models; `tests/` |
-| `task3/` | Interface code and screenshot |
+| `task3/` | Web page (`frontend/`: `index.html`, `style.css`, `app.js`) and `screenshot.png` |
 | `.env.example` | Required environment variables with placeholder values |
 
 ## Setup
@@ -157,10 +155,49 @@ Example: national malaria total for November 2026, from the reference run:
 ```
 
 ### Tests
-`python -m pytest task2` runs 35 tests: the happy path and the error cases for every endpoint. `conftest.py` builds a temporary database from the real `task1/schema.sql` with a small fixture (3 districts, 2 indicators, one district missing a value), and points the app at it through FastAPI's `dependency_overrides`. The tests never touch `hic.db` and need no network.
+`python -m pytest task2` runs 36 tests: the happy path and the error cases for every endpoint, plus one for the Task 3 page. `conftest.py` builds a temporary database from the real `task1/schema.sql` with a small fixture (3 districts, 2 indicators, one district missing a value), and points the app at it through FastAPI's `dependency_overrides`. The tests never touch `hic.db` and need no network.
 
-## Task 3 — Interface
-_TODO_
+## Task 3 — Interface (Option A: web page)
+
+```bash
+uvicorn task2.api.main:app --reload     # same command as Task 2
+```
+Open **http://127.0.0.1:8000/**. Pick an indicator from the dropdown. Links can open on a chosen indicator and theme: `/?indicator=malaria&theme=dark`. If port 8000 is taken, add `--port 8010`.
+
+![HIC District Dashboard, light mode: malaria, November 2026](task3/screenshot.png)
+
+Dark mode: [`task3/screenshot-dark.png`](task3/screenshot-dark.png).
+
+**What it shows** for the selected indicator in its most recent month:
+- **Four summary cards:**
+  - the national total
+  - districts reported (10 / 13, with the missing ones named)
+  - average completeness
+  - how many districts are below the 80% target
+- **A district table**, sortable by district, value or completeness, with:
+  - the value and a bar showing its size relative to the largest district
+  - data completeness as a progress bar plus a "Meets target" / "Below target" label, green at 80% or more and red below
+  - the missing indicators
+- **A national total row** that names the districts it excludes.
+- **A light/dark toggle** in the top bar. It starts from the system setting and remembers the choice.
+
+The layout follows the common pattern of current admin dashboards (summary cards above a data table, neutral greys, colour kept for status), as in shadcn/ui and Tremor. It is written by hand in plain CSS with no UI library.
+
+### Why a web page (Option A), and why plain HTML/JS
+- **Web page, not CLI:** the users are programme and district managers, not developers. A colour-coded table in a browser needs nothing installed, and a link can be shared.
+- **Plain HTML, CSS and JavaScript, not React:** it's one screen in three files (`task3/frontend/`): no Node, no `npm install`, no build step. A framework would be worth it with several screens or complex state, and this has neither.
+- **Served by the Task 2 FastAPI app** (`app.mount("/", StaticFiles(...))`, after the API routes), so one command runs everything. The page and the API share an origin, so no CORS setup is needed. The page reads data only through the API, like any other client.
+
+### Decisions
+- **"Most recent period" means the latest month with data for the selected indicator.** That is November 2026 for malaria and ANC 1st visit, and September 2026 for Penta3. The latest month overall would show Penta3 as 13 empty rows. The heading always states the month. Completeness is fetched for that same month, so the values and colours describe the same month.
+- **Every district appears, including those that did not report.** Rows are built from `/completeness`, which always lists all 13. A district with no value shows *Not reported* instead of disappearing.
+- **Colour is never the only signal.** Each status also says "Meets target" or "Below target", and there is a legend, for colour-blind users. Exactly 80% counts as meeting the target.
+- **With 3 indicators, 80% in practice means 100%.** Completeness can only be 0, 33, 67 or 100%, so a district is green only if it reported all three. In November 2026 every district is red because no district reported Penta3. That is what the source data says.
+- **Data is inserted with `textContent`, never `innerHTML`,** so nothing coming from the API can run as script in the page.
+- **States:** while loading, the figures fade. Errors appear as a readable alert, such as the API's own message or "Could not reach the API. Is the server running?". The layout adapts to tablet and phone widths.
+- **Theme:** colours are CSS variables switched by `data-theme` on `<html>`. A small script in `<head>` sets the theme before the page paints, so it never flashes the wrong one.
+
+A test in `task2/api/tests/test_api.py` checks that `/` serves the page and that the API routes still return JSON.
 
 ## Design decisions
 - **httpx** rather than requests: built-in timeouts, and `MockTransport` lets the tests replace DHIS2 with a fake server, with no network and no extra mocking library.
