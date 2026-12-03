@@ -2,8 +2,7 @@
 
 Extracts monthly district health data from DHIS2 into SQLite (Task 1), serves it through a REST API (Task 2), and shows it on a web dashboard (Task 3).
 
-![HIC District Dashboard: malaria, November 2026](task3/screenshot-readme.png)
-
+![Health Intelligence District Dashboard: malaria, November 2026](task3/screenshot-readme.png)
 
 | Task | What it does | Run |
 |------|--------------|-----|
@@ -43,7 +42,8 @@ Extracts monthly district health data from DHIS2 into SQLite (Task 1), serves it
 │   └── tests/                    # 36 tests on a temporary database
 ├── task3/
 │   ├── frontend/                 # index.html, style.css, app.js
-│   └── screenshot.png, screenshot-dark.png
+│   ├── screenshot-readme.png     # shown above
+│   └── screenshot.png, screenshot-dark.png   # full page, light and dark
 ├── .env.example                  # settings to copy into .env
 ├── requirements.txt              # runtime dependencies (pinned)
 ├── requirements-dev.txt          # + pytest, ruff, mypy
