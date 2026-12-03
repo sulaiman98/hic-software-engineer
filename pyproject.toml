@@ -9,11 +9,14 @@ line-length = 100
 select = ["E", "F", "W", "B", "I", "SIM", "N", "UP"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["extract"]
+known-first-party = ["extract", "task2"]
 
 [tool.pytest.ini_options]
-pythonpath = ["task1"]
-testpaths = ["task1/tests"]
+pythonpath = [".", "task1"]
+testpaths = ["task1/tests", "task2/api/tests"]
+# Starlette suggests a newer HTTP client for its TestClient; httpx still works and
+# is what the extractor uses, so the notice is hidden.
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]
 
 [tool.mypy]
 python_version = "3.10"

@@ -9,7 +9,7 @@ Extract health data from DHIS2, serve it through a REST API, and display it in a
 | Path | Contents |
 |------|----------|
 | `task1/` | DHIS2 extraction service (`extract.py`), `schema.sql`, sample extracted data |
-| `task2/api/` | FastAPI app and `tests/` |
+| `task2/api/` | FastAPI app: `main.py` builds the app, `routes.py` endpoints, `db.py` SQL, `schemas.py` models; `tests/` |
 | `task3/` | Interface code and screenshot |
 | `.env.example` | Required environment variables with placeholder values |
 
@@ -31,7 +31,7 @@ Code checks (configured in `pyproject.toml`):
 ```bash
 python -m pytest        # tests
 ruff check . && ruff format --check .   # lint + formatting
-mypy task1/extract.py   # type check
+mypy task1/extract.py task2/api   # type check
 ```
 
 ## Task 1 — DHIS2 data extraction
@@ -90,7 +90,74 @@ A fixed window, not DHIS2's rolling `LAST_12_MONTHS`, keeps runs reproducible. I
 On this 2.44 development build, a **paged** `/api/organisationUnits` request that asks for `parent[id]` silently omits the national unit, because it has no parent. The pager still says `total: 14` but only 13 units come back. The extractor asks for `path` instead (`/ImspTQPwCqd/O6uvpzGd5pu`) and takes the parent from it. The `pager.total` cross-check exists so this kind of silent loss is noticed.
 
 ## Task 2 — REST API
-_TODO_
+
+```bash
+python task1/extract.py                      # builds hic.db, if not done already
+uvicorn task2.api.main:app --reload          # from the repo root
+```
+
+Interactive documentation with a "Try it out" button for every endpoint: **http://127.0.0.1:8000/docs**. The API reads the database named by `DATABASE_URL`, the same variable Task 1 uses. Built with FastAPI. The endpoints are in `task2/api/routes.py`, input is validated by Pydantic models in `schemas.py`, and all SQL is in `db.py`. `main.py` only builds the app.
+
+### Endpoints
+| Endpoint | Returns |
+|----------|---------|
+| `GET /indicators` | Key, name, code and programme area of each indicator |
+| `GET /data?indicator=&period=&level=` | Values for one indicator and month, per `district` (default) or `national` |
+| `GET /completeness?period=` | Per district: the % of the indicators that were reported, which ones are missing, and DHIS2's reporting rates |
+| `POST /flag` | Stores a data-quality flag `{district, indicator, period, reason}` in the `flags` table |
+
+- **`indicator`** accepts the short key (`malaria`), the DHIS2 name, code or UID, ignoring case. **`district`** accepts the name (`Bo`) or UID.
+- **`period`** (YYYYMM) is optional on `/data` and `/completeness`. Without it they use the most recent month with data, which is what the Task 3 interface needs. The response always says which month was used.
+- **The national value is the sum of the districts that reported.** That is correct for these three counts, but a total with districts missing is an undercount. So every `/data` response includes `districts_reported`, `districts_expected` and `missing_districts`.
+
+### Status codes
+| Situation | Code | Example |
+|-----------|------|---------|
+| Read succeeded | 200 | `GET /indicators` |
+| Flag stored | 201 | `POST /flag` |
+| Badly formed input | 422 | `period=2026-11`, `level=province`, a blank `reason` |
+| Well-formed, but names something we do not have | 404 | `indicator=dengue`, `district=Atlantis`, a month never extracted |
+| Database file missing | 503 | `hic.db` not built yet; the message says to run the extractor |
+| Month extracted, but nothing reported | 200, empty `values` | `indicator=penta3&period=202611` |
+
+The last row is deliberate. "No district reported Penta3 in November" is a real answer. "We never extracted that month" is a different situation. Task 1's `extraction_log` lets the API tell the two apart. Errors use FastAPI's usual shape, `{"detail": ...}`.
+
+### Completeness vs reporting rate
+- **Completeness** (what the brief asks for) = reported ÷ expected × 100. *Expected* is one value per indicator per district, so 3. *Reported* is how many of them have a value that month. `missing` lists which indicators did not come in, so a district team knows what to follow up.
+- **Reporting rate** is DHIS2's own measure: the % of *facilities* in the district that submitted the form. It is included per data set as extra context. A district can have 100% completeness (every indicator has a value) while only 80% of its facilities reported, so the value itself may be low.
+- In **November 2026** no district reported Penta3, so every district shows 66.7%. That is what the source data says, not a bug.
+
+### curl examples
+```bash
+curl http://127.0.0.1:8000/indicators
+
+curl "http://127.0.0.1:8000/data?indicator=malaria&period=202611"
+curl "http://127.0.0.1:8000/data?indicator=malaria&period=202611&level=national"
+curl "http://127.0.0.1:8000/data?indicator=penta3"            # latest month with Penta3 data
+
+curl "http://127.0.0.1:8000/completeness?period=202611"
+
+curl -X POST http://127.0.0.1:8000/flag \
+  -H "Content-Type: application/json" \
+  -d '{"district": "Kono", "indicator": "malaria", "period": "202611", "reason": "No malaria data for November"}'
+
+# Error cases
+curl "http://127.0.0.1:8000/data?indicator=dengue&period=202611"     # 404, lists valid keys
+curl "http://127.0.0.1:8000/data?indicator=malaria&period=2026-11"   # 422, bad period format
+curl "http://127.0.0.1:8000/data?indicator=malaria&period=202701"    # 404, month not extracted
+```
+
+Example: national malaria total for November 2026, from the reference run:
+```json
+{"indicator": "malaria", "indicator_name": "Rapid diagnostic test for Malaria positive",
+ "period": "202611", "level": "national",
+ "values": [{"org_unit": "Sierra Leone", "org_unit_id": "ImspTQPwCqd", "value": 51079}],
+ "districts_reported": 10, "districts_expected": 13,
+ "missing_districts": ["Bonthe", "Koinadugu", "Kono"]}
+```
+
+### Tests
+`python -m pytest task2` runs 35 tests: the happy path and the error cases for every endpoint. `conftest.py` builds a temporary database from the real `task1/schema.sql` with a small fixture (3 districts, 2 indicators, one district missing a value), and points the app at it through FastAPI's `dependency_overrides`. The tests never touch `hic.db` and need no network.
 
 ## Task 3 — Interface
 _TODO_
@@ -100,12 +167,16 @@ _TODO_
 - **SQLite through Python's built-in `sqlite3`**: the reviewer needs nothing installed. The schema is plain SQL; moving to PostgreSQL would only need the `extraction_log`/`flags` ids changed to `SERIAL`.
 - **DHIS2 UIDs as primary keys**: every row traces back to the source system.
 - **One request per month** instead of one large request: small responses, and one bad month cannot spoil the rest.
+- **FastAPI with plain SQL, no ORM**: six small tables and a handful of queries. Readable SQL in one file (`db.py`) is easier to review than ORM models. FastAPI gives input validation, correct 422s and the `/docs` page for free.
+- **One SQLite connection per request**, opened read-write without permission to create the file. A wrong path gives a clear 503, not a silently empty database.
 
 ## Known limitations
 - Only district level (and the national root) is stored. Chiefdom and facility levels are not extracted.
 - Values are as fresh as the DHIS2 analytics tables, which the server rebuilds on its own schedule.
 - The demo server is shared and reset from time to time, so numbers can change between runs, and analytics is unavailable (HTTP 409) while it rebuilds. The raw responses and CSV of the reference run are kept in `task1/data/` for that reason.
 - Months are run one after another. With many indicators or levels, requests could be made concurrently.
+- The API has no authentication. Anyone who can reach it can add flags. In production, `POST /flag` would need a user identity, which would also be stored with each flag.
+- Flags can be created but not yet listed, updated or resolved through the API.
 
 ## Use of AI tools
 _DRAFT — edit into your own words:_ I used Claude (Anthropic) through Claude Code as a pair programmer: exploring the DHIS2 API, drafting the extractor, schema and tests, and checking the results against DHIS2's own totals. I reviewed, ran and tested all of the code, and made the design decisions (indicator choice, schema, error-handling policy) myself.
