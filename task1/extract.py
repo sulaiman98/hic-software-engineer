@@ -491,11 +491,15 @@ def extract_period(
 
 
 def save_raw(raw_dir: Path | None, filename: str, body: dict) -> None:
-    """Keep the untouched API response, since the demo server is reset from time to time."""
+    """Keep the untouched API response, since the demo server is reset from time to time.
+
+    Keys are sorted because DHIS2 returns them in no fixed order; this way a
+    re-run with the same data leaves the files unchanged.
+    """
     if raw_dir is None:
         return
     raw_dir.mkdir(parents=True, exist_ok=True)
-    (raw_dir / filename).write_text(json.dumps(body, indent=1))
+    (raw_dir / filename).write_text(json.dumps(body, indent=1, sort_keys=True) + "\n")
 
 
 def export_sample_csv(conn: sqlite3.Connection, path: Path) -> int:

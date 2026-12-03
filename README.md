@@ -2,13 +2,24 @@
 
 Extract health data from DHIS2, serve it through a REST API, and display it in a lightweight interface.
 
+## Quick start
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements-dev.txt
+cp .env.example .env              # fill in the DHIS2 demo credentials
+python task1/extract.py           # Task 1: DHIS2 -> hic.db (about 5 s)
+uvicorn task2.api.main:app        # Task 2 API + Task 3 page
+```
+Then open http://127.0.0.1:8000/ for the dashboard, or http://127.0.0.1:8000/docs for the API. Run the tests with `python -m pytest`. They need no network or credentials.
+
 ## Repository layout
 
 | Path | Contents |
 |------|----------|
 | `task1/` | DHIS2 extraction service (`extract.py`), `schema.sql`, sample extracted data |
 | `task2/api/` | FastAPI app: `main.py` builds the app, `routes.py` endpoints, `db.py` SQL, `schemas.py` models; `tests/` |
-| `task3/` | Web page (`frontend/`: `index.html`, `style.css`, `app.js`) and `screenshot.png` |
+| `task3/` | Web page (`frontend/`: `index.html`, `style.css`, `app.js`) and screenshots (light and dark) |
 | `.env.example` | Required environment variables with placeholder values |
 
 ## Setup
@@ -81,7 +92,7 @@ A fixed window, not DHIS2's rolling `LAST_12_MONTHS`, keeps runs reproducible. I
 | Some districts missing | Logged as `partial` with "n of 13 districts reported" |
 | Non-numeric value, or a row for an unknown org unit | Skipped with a warning |
 
-### Results of the reference run (2 Dec 2026)
+### Results of the reference run (2 Dec 2026, confirmed by a live run on 3 Dec)
 421 values (malaria 147, anc1 148, penta3 126) and 468 reporting rates. Incomplete months: December 2025, October and November 2026 (partial), plus Penta3 empty for October and November 2026.
 
 ### A DHIS2 quirk found along the way

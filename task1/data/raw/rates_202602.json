@@ -1,113 +1,47 @@
 {
+ "headerWidth": 4,
  "headers": [
   {
-   "name": "dx",
    "column": "Data",
-   "valueType": "TEXT",
-   "type": "java.lang.String",
    "hidden": false,
-   "meta": true
+   "meta": true,
+   "name": "dx",
+   "type": "java.lang.String",
+   "valueType": "TEXT"
   },
   {
-   "name": "pe",
    "column": "Period",
-   "valueType": "TEXT",
-   "type": "java.lang.String",
    "hidden": false,
-   "meta": true
+   "meta": true,
+   "name": "pe",
+   "type": "java.lang.String",
+   "valueType": "TEXT"
   },
   {
-   "name": "ou",
    "column": "Organisation unit",
-   "valueType": "TEXT",
-   "type": "java.lang.String",
    "hidden": false,
-   "meta": true
+   "meta": true,
+   "name": "ou",
+   "type": "java.lang.String",
+   "valueType": "TEXT"
   },
   {
-   "name": "value",
    "column": "Value",
-   "valueType": "NUMBER",
-   "type": "java.lang.Double",
    "hidden": false,
-   "meta": false
+   "meta": false,
+   "name": "value",
+   "type": "java.lang.Double",
+   "valueType": "NUMBER"
   }
  ],
+ "height": 39,
  "metaData": {
-  "items": {
-   "BfMAe6Itzgt.REPORTING_RATE": {
-    "name": "Child Health - Reporting rate"
-   },
-   "jUb8gELQApl": {
-    "name": "Kailahun"
-   },
-   "TEQlaapDQoK": {
-    "name": "Port Loko"
-   },
-   "eIQbndfxQMb": {
-    "name": "Tonkolili"
-   },
-   "Vth0fbpFcsO": {
-    "name": "Kono"
-   },
-   "PMa2VCrupOd": {
-    "name": "Kambia"
-   },
-   "ou": {
-    "name": "Organisation unit"
-   },
-   "O6uvpzGd5pu": {
-    "name": "Bo"
-   },
-   "bL4ooGhyHRQ": {
-    "name": "Pujehun"
-   },
-   "202602": {
-    "name": "February 2026"
-   },
-   "kJq2mPyFEHo": {
-    "name": "Kenema"
-   },
-   "eZDhcZi6FLP.REPORTING_RATE": {
-    "name": "Morbidity - Reporting rate"
-   },
-   "wjP19dkFeIk": {
-    "uid": "wjP19dkFeIk",
-    "name": "District"
-   },
-   "fdc6uOvgoji": {
-    "name": "Bombali"
-   },
-   "at6UHUQatSo": {
-    "name": "Western Area"
-   },
-   "dx": {
-    "name": "Data"
-   },
-   "pe": {
-    "name": "Period"
-   },
-   "lc3eMKXaEfw": {
-    "name": "Bonthe"
-   },
-   "QX4ZTUbOt3a.REPORTING_RATE": {
-    "name": "Reproductive Health - Reporting rate"
-   },
-   "qhqAxPSTUXp": {
-    "name": "Koinadugu"
-   },
-   "jmIPBj66vD6": {
-    "name": "Moyamba"
-   }
-  },
   "dimensions": {
+   "co": [],
    "dx": [
     "eZDhcZi6FLP.REPORTING_RATE",
     "QX4ZTUbOt3a.REPORTING_RATE",
     "BfMAe6Itzgt.REPORTING_RATE"
-   ],
-   "pe": [
-    "202602"
    ],
    "ou": [
     "O6uvpzGd5pu",
@@ -124,13 +58,78 @@
     "eIQbndfxQMb",
     "at6UHUQatSo"
    ],
-   "co": []
+   "pe": [
+    "202602"
+   ]
+  },
+  "items": {
+   "202602": {
+    "name": "February 2026"
+   },
+   "BfMAe6Itzgt.REPORTING_RATE": {
+    "name": "Child Health - Reporting rate"
+   },
+   "O6uvpzGd5pu": {
+    "name": "Bo"
+   },
+   "PMa2VCrupOd": {
+    "name": "Kambia"
+   },
+   "QX4ZTUbOt3a.REPORTING_RATE": {
+    "name": "Reproductive Health - Reporting rate"
+   },
+   "TEQlaapDQoK": {
+    "name": "Port Loko"
+   },
+   "Vth0fbpFcsO": {
+    "name": "Kono"
+   },
+   "at6UHUQatSo": {
+    "name": "Western Area"
+   },
+   "bL4ooGhyHRQ": {
+    "name": "Pujehun"
+   },
+   "dx": {
+    "name": "Data"
+   },
+   "eIQbndfxQMb": {
+    "name": "Tonkolili"
+   },
+   "eZDhcZi6FLP.REPORTING_RATE": {
+    "name": "Morbidity - Reporting rate"
+   },
+   "fdc6uOvgoji": {
+    "name": "Bombali"
+   },
+   "jUb8gELQApl": {
+    "name": "Kailahun"
+   },
+   "jmIPBj66vD6": {
+    "name": "Moyamba"
+   },
+   "kJq2mPyFEHo": {
+    "name": "Kenema"
+   },
+   "lc3eMKXaEfw": {
+    "name": "Bonthe"
+   },
+   "ou": {
+    "name": "Organisation unit"
+   },
+   "pe": {
+    "name": "Period"
+   },
+   "qhqAxPSTUXp": {
+    "name": "Koinadugu"
+   },
+   "wjP19dkFeIk": {
+    "name": "District",
+    "uid": "wjP19dkFeIk"
+   }
   }
  },
  "rowContext": {},
- "headerWidth": 4,
- "height": 39,
- "width": 4,
  "rows": [
   [
    "BfMAe6Itzgt.REPORTING_RATE",
@@ -366,5 +365,6 @@
    "jUb8gELQApl",
    "93.51"
   ]
- ]
+ ],
+ "width": 4
 }

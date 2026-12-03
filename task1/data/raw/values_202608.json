@@ -1,143 +1,58 @@
 {
+ "headerWidth": 4,
  "headers": [
   {
-   "name": "dx",
    "column": "Data",
-   "valueType": "TEXT",
-   "type": "java.lang.String",
    "hidden": false,
-   "meta": true
+   "meta": true,
+   "name": "dx",
+   "type": "java.lang.String",
+   "valueType": "TEXT"
   },
   {
-   "name": "pe",
    "column": "Period",
-   "valueType": "TEXT",
-   "type": "java.lang.String",
    "hidden": false,
-   "meta": true
+   "meta": true,
+   "name": "pe",
+   "type": "java.lang.String",
+   "valueType": "TEXT"
   },
   {
-   "name": "ou",
    "column": "Organisation unit",
-   "valueType": "TEXT",
-   "type": "java.lang.String",
    "hidden": false,
-   "meta": true
+   "meta": true,
+   "name": "ou",
+   "type": "java.lang.String",
+   "valueType": "TEXT"
   },
   {
-   "name": "value",
    "column": "Value",
-   "valueType": "NUMBER",
-   "type": "java.lang.Double",
    "hidden": false,
-   "meta": false
+   "meta": false,
+   "name": "value",
+   "type": "java.lang.Double",
+   "valueType": "NUMBER"
   }
  ],
+ "height": 39,
  "metaData": {
-  "items": {
-   "n6aMJNLdvep": {
-    "name": "Penta3 doses given"
-   },
-   "202608": {
-    "name": "August 2026"
-   },
-   "jUb8gELQApl": {
-    "name": "Kailahun"
-   },
-   "eIQbndfxQMb": {
-    "name": "Tonkolili"
-   },
-   "Vth0fbpFcsO": {
-    "name": "Kono"
-   },
-   "O6uvpzGd5pu": {
-    "name": "Bo"
-   },
-   "bL4ooGhyHRQ": {
-    "name": "Pujehun"
-   },
-   "SdOUI2yT46H": {
-    "name": "5-14y"
-   },
-   "kJq2mPyFEHo": {
-    "name": "Kenema"
-   },
-   "wjP19dkFeIk": {
-    "uid": "wjP19dkFeIk",
-    "name": "District"
-   },
-   "jOkIbJVhECg": {
-    "name": "15y+"
-   },
-   "at6UHUQatSo": {
-    "name": "Western Area"
-   },
-   "dx": {
-    "name": "Data"
-   },
-   "pq2XI5kz2BY": {
-    "name": "Fixed"
-   },
-   "PT59n8BQbqM": {
-    "name": "Outreach"
-   },
-   "S34ULMcHMca": {
-    "name": "0-11m"
-   },
-   "TEQlaapDQoK": {
-    "name": "Port Loko"
-   },
-   "psbwp3CQEhs": {
-    "name": "Fixed, >1y"
-   },
-   "PMa2VCrupOd": {
-    "name": "Kambia"
-   },
-   "ou": {
-    "name": "Organisation unit"
-   },
-   "Prlt0C1RF0s": {
-    "name": "Fixed, <1y"
-   },
-   "hEFKSsPV5et": {
-    "name": "Outreach, >1y"
-   },
-   "V6L425pT3A0": {
-    "name": "Outreach, <1y"
-   },
-   "fbfJHSPpUQD": {
-    "name": "ANC 1st visit"
-   },
-   "wHBMVthqIX4": {
-    "name": "12-59m"
-   },
-   "fdc6uOvgoji": {
-    "name": "Bombali"
-   },
-   "wZwzzRnr9N4": {
-    "name": "Rapid diagnostic test for Malaria positive"
-   },
-   "pe": {
-    "name": "Period"
-   },
-   "lc3eMKXaEfw": {
-    "name": "Bonthe"
-   },
-   "qhqAxPSTUXp": {
-    "name": "Koinadugu"
-   },
-   "jmIPBj66vD6": {
-    "name": "Moyamba"
-   }
-  },
   "dimensions": {
+   "co": [
+    "S34ULMcHMca",
+    "pq2XI5kz2BY",
+    "psbwp3CQEhs",
+    "Prlt0C1RF0s",
+    "hEFKSsPV5et",
+    "PT59n8BQbqM",
+    "SdOUI2yT46H",
+    "V6L425pT3A0",
+    "wHBMVthqIX4",
+    "jOkIbJVhECg"
+   ],
    "dx": [
     "wZwzzRnr9N4",
     "fbfJHSPpUQD",
     "n6aMJNLdvep"
-   ],
-   "pe": [
-    "202608"
    ],
    "ou": [
     "O6uvpzGd5pu",
@@ -154,24 +69,108 @@
     "eIQbndfxQMb",
     "at6UHUQatSo"
    ],
-   "co": [
-    "S34ULMcHMca",
-    "pq2XI5kz2BY",
-    "psbwp3CQEhs",
-    "Prlt0C1RF0s",
-    "hEFKSsPV5et",
-    "PT59n8BQbqM",
-    "SdOUI2yT46H",
-    "V6L425pT3A0",
-    "wHBMVthqIX4",
-    "jOkIbJVhECg"
+   "pe": [
+    "202608"
    ]
+  },
+  "items": {
+   "202608": {
+    "name": "August 2026"
+   },
+   "O6uvpzGd5pu": {
+    "name": "Bo"
+   },
+   "PMa2VCrupOd": {
+    "name": "Kambia"
+   },
+   "PT59n8BQbqM": {
+    "name": "Outreach"
+   },
+   "Prlt0C1RF0s": {
+    "name": "Fixed, <1y"
+   },
+   "S34ULMcHMca": {
+    "name": "0-11m"
+   },
+   "SdOUI2yT46H": {
+    "name": "5-14y"
+   },
+   "TEQlaapDQoK": {
+    "name": "Port Loko"
+   },
+   "V6L425pT3A0": {
+    "name": "Outreach, <1y"
+   },
+   "Vth0fbpFcsO": {
+    "name": "Kono"
+   },
+   "at6UHUQatSo": {
+    "name": "Western Area"
+   },
+   "bL4ooGhyHRQ": {
+    "name": "Pujehun"
+   },
+   "dx": {
+    "name": "Data"
+   },
+   "eIQbndfxQMb": {
+    "name": "Tonkolili"
+   },
+   "fbfJHSPpUQD": {
+    "name": "ANC 1st visit"
+   },
+   "fdc6uOvgoji": {
+    "name": "Bombali"
+   },
+   "hEFKSsPV5et": {
+    "name": "Outreach, >1y"
+   },
+   "jOkIbJVhECg": {
+    "name": "15y+"
+   },
+   "jUb8gELQApl": {
+    "name": "Kailahun"
+   },
+   "jmIPBj66vD6": {
+    "name": "Moyamba"
+   },
+   "kJq2mPyFEHo": {
+    "name": "Kenema"
+   },
+   "lc3eMKXaEfw": {
+    "name": "Bonthe"
+   },
+   "n6aMJNLdvep": {
+    "name": "Penta3 doses given"
+   },
+   "ou": {
+    "name": "Organisation unit"
+   },
+   "pe": {
+    "name": "Period"
+   },
+   "pq2XI5kz2BY": {
+    "name": "Fixed"
+   },
+   "psbwp3CQEhs": {
+    "name": "Fixed, >1y"
+   },
+   "qhqAxPSTUXp": {
+    "name": "Koinadugu"
+   },
+   "wHBMVthqIX4": {
+    "name": "12-59m"
+   },
+   "wZwzzRnr9N4": {
+    "name": "Rapid diagnostic test for Malaria positive"
+   },
+   "wjP19dkFeIk": {
+    "name": "District",
+    "uid": "wjP19dkFeIk"
+   }
   }
  },
  "rowContext": {},
- "headerWidth": 4,
- "height": 39,
- "width": 4,
  "rows": [
   [
    "n6aMJNLdvep",
@@ -407,5 +406,6 @@
    "O6uvpzGd5pu",
    "2875"
   ]
- ]
+ ],
+ "width": 4
 }
