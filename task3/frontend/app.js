@@ -22,14 +22,16 @@ let sort = { key: "district", dir: 1 };
 
 // ---------------------------------------------------------------- helpers
 
-async function getJSON(url) {
+async function getJSON(url, signal) {
   let response;
   try {
-    response = await fetch(url);
-  } catch {
+    response = await fetch(url, { signal });
+  } catch (error) {
+    if (error.name === "AbortError") throw error; // cancelled on purpose, not a network failure
     throw new Error("Could not reach the API. Is the server running?");
   }
   const body = await response.json().catch(() => ({}));
+  signal?.throwIfAborted(); // the .catch above would hide a cancel during the body read
   if (!response.ok) {
     const detail = typeof body.detail === "string" ? body.detail : response.statusText;
     throw new Error(`${detail} (HTTP ${response.status})`);
@@ -119,18 +121,31 @@ async function loadIndicators() {
   await showIndicator(els.select.value);
 }
 
+// Requests of the indicator on screen. Switching indicators cancels them, so a
+// slow older response can never overwrite the newer one.
+let controller = null;
+
 async function showIndicator(key) {
+  controller?.abort();
+  controller = new AbortController();
+  const { signal } = controller;
+
   document.body.classList.add("loading");
   els.status.hidden = true;
-  // No period: the API returns the most recent month with data for this indicator.
-  const data = await getJSON(`/data?indicator=${encodeURIComponent(key)}`);
-  // Completeness and the national total for that same month.
-  const [completeness, national] = await Promise.all([
-    getJSON(`/completeness?period=${data.period}`),
-    getJSON(`/data?indicator=${encodeURIComponent(key)}&period=${data.period}&level=national`),
-  ]);
-  render(data, completeness, national);
-  document.body.classList.remove("loading");
+  try {
+    // No period: the API returns the most recent month with data for this indicator.
+    const data = await getJSON(`/data?indicator=${encodeURIComponent(key)}`, signal);
+    // Completeness and the national total for that same month.
+    const [completeness, national] = await Promise.all([
+      getJSON(`/completeness?period=${data.period}`, signal),
+      getJSON(`/data?indicator=${encodeURIComponent(key)}&period=${data.period}&level=national`, signal),
+    ]);
+    render(data, completeness, national);
+    document.body.classList.remove("loading");
+  } catch (error) {
+    if (error.name === "AbortError") return; // a newer showIndicator call took over
+    throw error;
+  }
 }
 
 // ---------------------------------------------------------------- rendering
