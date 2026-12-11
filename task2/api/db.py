@@ -17,10 +17,11 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 DISTRICT_LEVEL = 2
 NATIONAL_LEVEL = 1
 
+load_dotenv(ROOT_DIR / ".env")
+
 
 def database_path() -> Path:
     """Read DATABASE_URL (same variable as Task 1), resolving relative paths from the repo root."""
-    load_dotenv(ROOT_DIR / ".env")
     url = os.getenv("DATABASE_URL", "sqlite:///hic.db")
     prefix = "sqlite:///"
     if not url.startswith(prefix):
